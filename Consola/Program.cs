@@ -1,0 +1,25 @@
+﻿Libreria.Figuras.Circulo circulo = new Libreria.Figuras.Circulo();
+decimal areaC = circulo.CalculArarea(5);
+decimal perimetroC = circulo.CalcularPerimetro(5);
+Console.WriteLine(" el area del circulo es: " + areaC);
+Console.WriteLine(" el perimetro del circulo es: " + perimetroC);
+Console.WriteLine();
+Libreria.Figuras.Cuadrado Cuadrado = new Libreria.Figuras.Cuadrado();
+decimal areaCU = Cuadrado.CalculArarea(5);
+decimal perimetroCU = Cuadrado.CalcularPerimetro(5);
+Console.WriteLine(" el area del cuadrado es:" + areaCU);
+Console.WriteLine(" el perimetro del Cuadrado es: " + perimetroCU);
+Console.WriteLine();
+Libreria.Figuras.Rectangulo Rectangulo = new Libreria.Figuras.Rectangulo();
+decimal areaR = Rectangulo.CalculArarea(10, 5);
+decimal perimetroR = Rectangulo.CalcularPerimetro(10, 5);
+Console.WriteLine(" el area del rectangulo es: " + areaR);
+Console.WriteLine(" el perimetro del rectangulo es:" + perimetroR);
+Console.WriteLine();
+Libreria.Figuras.Triangulo Triangulo = new Libreria.Figuras.Triangulo();
+decimal areaT = Triangulo.CalculArarea(5,6);
+decimal perimetroT = Triangulo.CalcularPerimetro(5);
+Console.WriteLine(" el area del Triangulo es: " + areaT);
+Console.WriteLine(" el perimetro del triangulo es: " + perimetroT);
+Console.WriteLine();
+
